@@ -1,4 +1,4 @@
-# Git Node API
+# Social Network API
 
 API REST desarrollada con Node.js, Express y MongoDB para una aplicación de red social.
 
@@ -27,8 +27,8 @@ El proyecto fue creado con Node.js 9.4.0, aunque también puede probarse con ver
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/mcmauriciodev/git_node_api.git
-cd git_node_api
+git clone https://github.com/mcmauriciodev/social-network-api.git
+cd social-network-api
 ```
 
 2. Instala las dependencias:
